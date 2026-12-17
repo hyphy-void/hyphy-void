@@ -13,7 +13,7 @@ Currently exploring **agent loops, tool calling, and harness design**, while
 contributing to open source. I enjoy building things, breaking things, and
 figuring out how they work.
 
-[Personal website](https://lihaozheng.dev) · [GitHub](https://github.com/hyphy-void) · [Parcel Wiki](https://parcelwiki.pages.dev/)
+[Personal website](https://lihaozheng.me) · [GitHub](https://github.com/hyphy-void) · [Parcel Wiki](https://parcelwiki.pages.dev/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hyphy-void/hyphy-void/output/github-contribution-grid-snake-dark.svg">
