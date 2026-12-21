@@ -1,19 +1,10 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="960" alt="Hi, I'm Haozheng. Building useful tools. Exploring how agents work.">
-</picture>
+<img src="assets/landscape.jpg" width="960" alt="Aerial view of turquoise waves washing onto white sand">
 
-Computer Science undergraduate at **Minzu University of China**, interested in
-**open source, AI, Web3, and infrastructure**. Linux enthusiast with a soft spot
-for developer tools.
+## Hi, I'm Haozheng.
 
-Currently exploring **agent loops, tool calling, and harness design**, while
-contributing to open source. I enjoy building things, breaking things, and
-figuring out how they work.
+I study computer science at Minzu University of China and build open-source developer tools.
 
-[Personal website](https://lihaozheng.me) · [GitHub](https://github.com/hyphy-void) · [Parcel Wiki](https://parcelwiki.pages.dev/)
+[Website](https://lihaozheng.me) · [Parcel Wiki](https://parcelwiki.pages.dev/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hyphy-void/hyphy-void/output/github-contribution-grid-snake-dark.svg">
